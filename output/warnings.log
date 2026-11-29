@@ -1,3 +1,3 @@
-2026-11-28 04:04:25,146 | INFO | Starting Investment OS production engine; mode=live_public
-2026-11-28 04:04:33,147 | WARNING | Event calendar is only partially available; missing checks: ['required_asset_scopes', 'five_company_earnings']
-2026-11-28 04:04:33,632 | INFO | Completed: Buy=53.93 Risk=72.13 Margin=40.0 Target=0.0% CC=STOP_NEW_CC
+2026-11-29 03:09:48,215 | INFO | Starting Investment OS production engine; mode=live_public
+2026-11-29 03:09:55,948 | WARNING | Event calendar is only partially available; missing checks: ['required_asset_scopes', 'five_company_earnings']
+2026-11-29 03:09:56,442 | INFO | Completed: Buy=53.93 Risk=72.13 Margin=40.0 Target=0.0% CC=STOP_NEW_CC
