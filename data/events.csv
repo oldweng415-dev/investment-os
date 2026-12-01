@@ -1,5 +1,4 @@
 event_date,asset,event_type,description,source,is_proxy
-2026-11-20,MARKET,macro_release,State Employment and Unemployment (Monthly),BLS_ICS,False
 2026-11-25,MARKET,macro_release,Gross Domestic Product,BEA_RELEASE_SCHEDULE,False
 2026-11-25,MARKET,macro_release,Personal Income and Outlays,BEA_RELEASE_SCHEDULE,False
 2026-12-01,MARKET,macro_release,Job Openings and Labor Turnover Survey,BLS_ICS,False
@@ -26,6 +25,7 @@ event_date,asset,event_type,description,source,is_proxy
 2027-01-28,MARKET,macro_release,Personal Income and Outlays,BEA_RELEASE_SCHEDULE,False
 2027-02-03,GOOGL,earnings,GOOGL estimated earnings date,YFINANCE_EARNINGS_PROXY,True
 2027-02-04,AMZN,earnings,AMZN estimated earnings date,YFINANCE_EARNINGS_PROXY,True
+2027-02-24,NVDA,earnings,NVDA estimated earnings date,YFINANCE_EARNINGS_PROXY,True
 2027-02-25,MARKET,macro_release,Gross Domestic Product,BEA_RELEASE_SCHEDULE,False
 2027-02-25,MARKET,macro_release,Personal Income and Outlays,BEA_RELEASE_SCHEDULE,False
 2027-03-17,MARKET,fomc,FOMC policy decision,FED_FOMC_CALENDAR,False
