@@ -1,2 +1,2 @@
-2026-12-01 11:03:15,994 | INFO | Starting Investment OS production engine; mode=live_public
-2026-12-01 11:03:27,519 | INFO | Completed: Buy=54.18 Risk=71.72 Margin=40.0 Target=0.0% CC=STOP_NEW_CC
+2026-12-02 17:42:27,338 | INFO | Starting Investment OS production engine; mode=live_public
+2026-12-02 17:42:39,250 | INFO | Completed: Buy=55.47 Risk=70.22 Margin=40.0 Target=0.0% CC=STOP_NEW_CC

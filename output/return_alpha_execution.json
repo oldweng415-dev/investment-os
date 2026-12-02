@@ -1,15 +1,15 @@
 {
   "model_version": "v3_rank_relative_alpha_nonoverlap",
-  "signal_date": "2026-11-30",
-  "effective_date": "2026-12-01",
-  "decision_due": false,
+  "signal_date": "2026-12-02",
+  "effective_date": "2026-12-03",
+  "decision_due": true,
   "decision_interval_business_days": 10,
-  "last_model_decision_date": "2026-11-17",
+  "last_model_decision_date": "2026-12-02",
   "expert": "risk_off",
   "expected_relative_alpha_60d_pct": 0.0,
   "stable_expected_relative_alpha_60d_pct": 0.0,
-  "static_baseline_60d_pct": 4.948317371621685,
-  "expected_net_return_60d_pct": 4.948317371621685,
+  "static_baseline_60d_pct": 4.925834621071243,
+  "expected_net_return_60d_pct": 4.925834621071243,
   "forecast_rank": 0.0,
   "stable_forecast_rank": 0.0,
   "rank_pass_count": 0,
@@ -18,7 +18,7 @@
   "alpha_demand_margin_pct": 0.0,
   "risk_cap_margin_pct": 0.0,
   "alpha_reasons": [
-    "Carry_Previous_Scheduled_Demand"
+    "Risk_Off_Expert"
   ],
   "risk_reasons": [
     "Hard_Risk_Cap_Zero"
@@ -36,7 +36,7 @@
   "entry_date": null,
   "entry_price": null,
   "peak_price": null,
-  "model_train_end": "2026-10-02",
+  "model_train_end": "2026-10-30",
   "strict_pit_ready": false,
   "note": "V3 uses direct relative-alpha ranking, a 10-business-day decision cadence, and daily risk exits. Diagnostic probability does not determine leverage."
 }
