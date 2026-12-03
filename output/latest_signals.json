@@ -1,42 +1,41 @@
 {
-  "signal_date": "2026-12-02",
-  "decision_date": "2026-12-03",
-  "generated_at": "2026-12-02T17:42:39.097729+00:00",
+  "signal_date": "2026-12-03",
+  "decision_date": "2026-12-04",
+  "generated_at": "2026-12-03T21:41:07.264218+00:00",
   "data_mode": "live_public",
   "historical_data_is_revised": true,
   "scores": {
-    "Buy_Score": 55.47,
-    "Risk_Score": 70.22,
-    "Margin_Score": 40.0,
-    "Carry_Score": 29.61
+    "Buy_Score": 55.37,
+    "Risk_Score": 60.09,
+    "Margin_Score": 47.92,
+    "Carry_Score": 28.98
   },
   "modules": {
-    "Market_Regime": 11.63,
+    "Market_Regime": 13.28,
     "AI_Cycle": 96.54,
-    "Valuation": 65.46,
-    "Macro": 60.99,
-    "Liquidity": 58.61,
-    "Positioning": 65.12
+    "Valuation": 65.61,
+    "Macro": 61.28,
+    "Liquidity": 57.89,
+    "Positioning": 62.64
   },
   "allocation": {
-    "Target_Margin_Pct": 0.0,
+    "Target_Margin_Pct": 1.0,
     "Target_Cash_Min_Pct": 20,
     "Target_Cash_Max_Pct": 25
   },
   "covered_call": {
     "status": "STOP_NEW_CC",
     "reason": [
-      "Risk_Score_high",
       "AI_Cycle_accelerating",
       "Major_event_within_10_trading_days"
     ],
     "options_data_available": true,
-    "iv30_pct": 22.5639,
-    "rv20_pct": 48.2719,
-    "iv_minus_rv_pct_points": -25.7079,
+    "iv30_pct": 23.0331,
+    "rv20_pct": 48.2691,
+    "iv_minus_rv_pct_points": -25.236,
     "strike_recommendation_available": false
   },
-  "action": "禁止新增融資；建議現金 20%–25%，保留核心持股與風險彈性。",
+  "action": "僅限核心 ETF 小量分批；目標融資 1.0%，現金 20%–25%。",
   "effective_module_weights": {
     "buy": {
       "market_regime": 0.25,
@@ -65,7 +64,7 @@
   },
   "module_data_quality": {
     "market_regime": {
-      "score": 11.63,
+      "score": 13.28,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -78,7 +77,7 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-03"
     },
     "ai_cycle": {
       "score": 96.54,
@@ -93,10 +92,10 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-03"
     },
     "valuation": {
-      "score": 65.46,
+      "score": 65.61,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -110,10 +109,10 @@
         "forward_estimates_unavailable"
       ],
       "stale_inputs": [],
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-03"
     },
     "macro": {
-      "score": 60.99,
+      "score": 61.28,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -126,10 +125,10 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-03"
     },
     "liquidity": {
-      "score": 58.61,
+      "score": 57.89,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -142,10 +141,10 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-03"
     },
     "positioning": {
-      "score": 65.12,
+      "score": 62.64,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -159,7 +158,7 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-02"
+      "last_updated": "2026-12-03"
     }
   },
   "data_quality": {
@@ -210,17 +209,15 @@
     }
   },
   "risk_overrides": [
-    "HY_OAS_Extreme",
-    "Breadth_Collapse"
+    "HY_OAS_Extreme"
   ],
   "decision_reasons": [
-    "Risk_Score_above_70",
-    "Margin_Score_below_45"
+    "Small_ETF_accumulation_zone"
   ],
   "modifiers": {
     "panic_bonus": 0.0,
     "euphoria_penalty": 0.0,
-    "expected_return_spread_pct_points": -1.7316
+    "expected_return_spread_pct_points": -1.7928
   },
   "upcoming_events": [
     {
@@ -257,49 +254,49 @@
     }
   ],
   "raw_indicators": {
-    "market_regime.spy_trend_distance": -0.0003,
-    "market_regime.qqq_trend_distance": -0.0355,
-    "market_regime.soxx_trend_distance": -0.1358,
-    "market_regime.breadth_score": 15.3286,
-    "market_regime.hy_oas": 3.51,
-    "market_regime.hy_oas_percentile": 94.3409,
+    "market_regime.spy_trend_distance": 0.0014,
+    "market_regime.qqq_trend_distance": -0.0305,
+    "market_regime.soxx_trend_distance": -0.1222,
+    "market_regime.breadth_score": 21.3302,
+    "market_regime.hy_oas": 3.48,
+    "market_regime.hy_oas_percentile": 92.6197,
     "ai_cycle.nvidia_revenue_yoy_proxy": 105.8511,
     "ai_cycle.hyperscaler_capex_yoy": 102.4141,
     "ai_cycle.tsmc_hpc_growth": 68.3871,
     "ai_cycle.micron_dc_hbm_score": 1041.5346,
-    "valuation.trailing_pe": 19.8084,
-    "valuation.fcf_yield": 1.2778,
-    "valuation.earnings_yield": 5.0484,
-    "valuation.erp": 2.2684,
+    "valuation.trailing_pe": 19.5419,
+    "valuation.fcf_yield": 1.2953,
+    "valuation.earnings_yield": 5.1172,
+    "valuation.erp": 2.2072,
     "macro.core_pce_3m_annualized": 3.6257,
     "macro.sahm_style_gap": 0.0,
-    "macro.claims_4w_26w_ratio": 0.9557,
+    "macro.claims_4w_26w_ratio": 0.9535,
     "macro.yield_curve_stress": 0.0,
     "macro.gdpnow_score": 78.294,
     "liquidity.walcl_bn": 6732.044,
     "liquidity.tga_bn": 902.038,
-    "liquidity.rrp_bn": 0.57,
-    "liquidity.net_fed_liquidity_bn": 5829.436,
-    "liquidity.nfl_13w_change_bn": 49.435,
-    "liquidity.nfl_26w_change_bn": -101.061,
-    "liquidity.nfl_13w_percentile": 60.8929,
+    "liquidity.rrp_bn": 0.876,
+    "liquidity.net_fed_liquidity_bn": 5829.13,
+    "liquidity.nfl_13w_change_bn": 55.68,
+    "liquidity.nfl_26w_change_bn": -43.794,
+    "liquidity.nfl_13w_percentile": 61.7659,
     "liquidity.nfl_formula_check_bn": 0.0,
     "liquidity.reserve_balances_bn": 2963.667,
     "liquidity.real_m2_yoy": 2.0817,
-    "positioning.vix": 18.6,
-    "positioning.vix_percentile": 75.2183,
-    "positioning.vix3m": 20.51,
-    "positioning.vix_term_ratio": 0.9069,
+    "positioning.vix": 18.46,
+    "positioning.vix_percentile": 70.6944,
+    "positioning.vix3m": 20.31,
+    "positioning.vix_term_ratio": 0.9089,
     "positioning.vix_backwardation": 0.0,
     "positioning.skew": null,
-    "positioning.skew_percentile": 82.5794,
-    "positioning.vvix": 88.93,
-    "positioning.vvix_percentile": 53.9087,
-    "positioning.equity_put_call": 0.56,
+    "positioning.skew_percentile": 86.2302,
+    "positioning.vvix": 88.18,
+    "positioning.vvix_percentile": 42.877,
+    "positioning.equity_put_call": 0.55,
     "positioning.cftc_positioning": 8.681,
-    "positioning.iv30": 22.5639,
-    "positioning.rv20": 48.2719,
-    "positioning.iv_rv_spread": -25.7079
+    "positioning.iv30": 23.0331,
+    "positioning.rv20": 48.2691,
+    "positioning.iv_rv_spread": -25.236
   },
   "methodology_notes": [
     "live_public FRED history may contain revisions and is not strict PIT.",
@@ -308,15 +305,13 @@
     "Options IV/RV data is a QQQ yfinance proxy. No verified delta is available, so no exact covered-call strike is produced."
   ],
   "margin_execution": {
-    "signal_date": "2026-12-02",
-    "effective_date": "2026-12-03",
-    "raw_target_margin_pct": 0.0,
+    "signal_date": "2026-12-03",
+    "effective_date": "2026-12-04",
+    "raw_target_margin_pct": 1.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
     "action": "HOLD_ZERO",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit",
       "Risk_Override_Hard_Exit"
     ],
     "hard_exit": true,
@@ -328,16 +323,16 @@
   },
   "return_alpha": {
     "model_version": "v3_rank_relative_alpha_nonoverlap",
-    "signal_date": "2026-12-02",
-    "effective_date": "2026-12-03",
-    "decision_due": true,
+    "signal_date": "2026-12-03",
+    "effective_date": "2026-12-04",
+    "decision_due": false,
     "decision_interval_business_days": 10,
     "last_model_decision_date": "2026-12-02",
     "expert": "risk_off",
     "expected_relative_alpha_60d_pct": 0.0,
     "stable_expected_relative_alpha_60d_pct": 0.0,
-    "static_baseline_60d_pct": 4.925834621071243,
-    "expected_net_return_60d_pct": 4.925834621071243,
+    "static_baseline_60d_pct": 4.921269458117291,
+    "expected_net_return_60d_pct": 4.921269458117291,
     "forecast_rank": 0.0,
     "stable_forecast_rank": 0.0,
     "rank_pass_count": 0,
@@ -346,18 +341,18 @@
     "alpha_demand_margin_pct": 0.0,
     "risk_cap_margin_pct": 0.0,
     "alpha_reasons": [
-      "Risk_Off_Expert"
+      "Carry_Previous_Scheduled_Demand"
     ],
     "risk_reasons": [
-      "Hard_Risk_Cap_Zero"
+      "Risk_Above_55_Penalty",
+      "Weak_Regime_Cap"
     ],
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "HOLD",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit"
+      "Inside_No_Trade_Band"
     ],
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,

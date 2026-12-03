@@ -1,13 +1,11 @@
 {
-  "signal_date": "2026-12-02",
-  "effective_date": "2026-12-03",
-  "raw_target_margin_pct": 0.0,
+  "signal_date": "2026-12-03",
+  "effective_date": "2026-12-04",
+  "raw_target_margin_pct": 1.0,
   "confirmed_target_margin_pct": 0.0,
   "model_actual_margin_pct": 0.0,
   "action": "HOLD_ZERO",
   "reasons": [
-    "Risk_Score_Hard_Exit",
-    "Margin_Score_Hard_Exit",
     "Risk_Override_Hard_Exit"
   ],
   "hard_exit": true,
