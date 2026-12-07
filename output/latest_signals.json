@@ -1,7 +1,7 @@
 {
   "signal_date": "2026-12-04",
   "decision_date": "2026-12-07",
-  "generated_at": "2026-12-06T03:23:11.622226+00:00",
+  "generated_at": "2026-12-07T03:42:24.437911+00:00",
   "data_mode": "live_public",
   "historical_data_is_revised": true,
   "scores": {
@@ -31,9 +31,9 @@
       "Major_event_within_10_trading_days"
     ],
     "options_data_available": true,
-    "iv30_pct": 27.5398,
+    "iv30_pct": 27.5062,
     "rv20_pct": 42.8094,
-    "iv_minus_rv_pct_points": -15.2697,
+    "iv_minus_rv_pct_points": -15.3032,
     "strike_recommendation_available": false
   },
   "action": "禁止新增融資；建議現金 20%–25%，保留核心持股與風險彈性。",
@@ -289,9 +289,9 @@
     "positioning.vvix_percentile": 49.0675,
     "positioning.equity_put_call": 0.64,
     "positioning.cftc_positioning": 2.3896,
-    "positioning.iv30": 27.5398,
+    "positioning.iv30": 27.5062,
     "positioning.rv20": 42.8094,
-    "positioning.iv_rv_spread": -15.2697
+    "positioning.iv_rv_spread": -15.3032
   },
   "methodology_notes": [
     "live_public FRED history may contain revisions and is not strict PIT.",
@@ -324,8 +324,8 @@
     "expert": "risk_off",
     "expected_relative_alpha_60d_pct": 0.0,
     "stable_expected_relative_alpha_60d_pct": 0.0,
-    "static_baseline_60d_pct": 4.914846433587883,
-    "expected_net_return_60d_pct": 4.914846433587883,
+    "static_baseline_60d_pct": 4.9148464848309255,
+    "expected_net_return_60d_pct": 4.9148464848309255,
     "forecast_rank": 0.0,
     "stable_forecast_rank": 0.0,
     "rank_pass_count": 0,
