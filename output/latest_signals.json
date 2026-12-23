@@ -1,21 +1,21 @@
 {
   "signal_date": "2026-12-21",
   "decision_date": "2026-12-22",
-  "generated_at": "2026-12-22T03:26:40.460236+00:00",
+  "generated_at": "2026-12-23T02:42:53.826916+00:00",
   "data_mode": "live_public",
   "historical_data_is_revised": true,
   "scores": {
-    "Buy_Score": 53.83,
-    "Risk_Score": 72.77,
+    "Buy_Score": 54.0,
+    "Risk_Score": 72.65,
     "Margin_Score": 40.0,
-    "Carry_Score": 31.92
+    "Carry_Score": 32.82
   },
   "modules": {
     "Market_Regime": 8.35,
     "AI_Cycle": 95.49,
-    "Valuation": 68.48,
+    "Valuation": 69.2,
     "Macro": 61.28,
-    "Liquidity": 53.5,
+    "Liquidity": 53.83,
     "Positioning": 61.2
   },
   "allocation": {
@@ -96,7 +96,7 @@
       "last_updated": "2026-12-21"
     },
     "valuation": {
-      "score": 68.48,
+      "score": 69.2,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -129,7 +129,7 @@
       "last_updated": "2026-12-21"
     },
     "liquidity": {
-      "score": 53.5,
+      "score": 53.83,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -220,7 +220,7 @@
   "modifiers": {
     "panic_bonus": 0.0,
     "euphoria_penalty": 0.0,
-    "expected_return_spread_pct_points": -1.515
+    "expected_return_spread_pct_points": -1.4324
   },
   "upcoming_events": [
     {
@@ -246,15 +246,15 @@
     "market_regime.soxx_trend_distance": -0.117,
     "market_regime.breadth_score": 0.2286,
     "market_regime.hy_oas": 3.65,
-    "market_regime.hy_oas_percentile": 97.1333,
+    "market_regime.hy_oas_percentile": 97.1295,
     "ai_cycle.nvidia_revenue_yoy_proxy": 103.2137,
     "ai_cycle.hyperscaler_capex_yoy": 102.4141,
     "ai_cycle.tsmc_hpc_growth": 68.3871,
     "ai_cycle.micron_dc_hbm_score": 778.1841,
-    "valuation.trailing_pe": 18.7792,
-    "valuation.fcf_yield": 1.4356,
-    "valuation.earnings_yield": 5.325,
-    "valuation.erp": 2.485,
+    "valuation.trailing_pe": 18.4925,
+    "valuation.fcf_yield": 1.4578,
+    "valuation.earnings_yield": 5.4076,
+    "valuation.erp": 2.5476,
     "macro.core_pce_3m_annualized": 3.6257,
     "macro.sahm_style_gap": 0.0,
     "macro.claims_4w_26w_ratio": 0.9334,
@@ -269,7 +269,7 @@
     "liquidity.nfl_13w_percentile": 57.2817,
     "liquidity.nfl_formula_check_bn": 0.0,
     "liquidity.reserve_balances_bn": 2995.713,
-    "liquidity.real_m2_yoy": 2.0817,
+    "liquidity.real_m2_yoy": 2.3372,
     "positioning.vix": 17.0,
     "positioning.vix_percentile": 66.3294,
     "positioning.vix3m": 19.89,
@@ -297,15 +297,11 @@
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "NO_NEW_SIGNAL",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit",
-      "Risk_Override_Hard_Exit"
+      "Signal_Date_Already_Processed"
     ],
-    "hard_exit": true,
-    "increase_streak": 0,
-    "decrease_streak": 0,
+    "hard_exit": false,
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,
     "note": "model_actual_margin_pct is a persistent model target, not broker-confirmed debt."
@@ -320,8 +316,8 @@
     "expert": "risk_off",
     "expected_relative_alpha_60d_pct": 0.0,
     "stable_expected_relative_alpha_60d_pct": 0.0,
-    "static_baseline_60d_pct": 4.84493090973672,
-    "expected_net_return_60d_pct": 4.84493090973672,
+    "static_baseline_60d_pct": 4.844931121000654,
+    "expected_net_return_60d_pct": 4.844931121000654,
     "forecast_rank": 0.0,
     "stable_forecast_rank": 0.0,
     "rank_pass_count": 0,
@@ -338,10 +334,9 @@
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "NO_NEW_SIGNAL",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit"
+      "Signal_Date_Already_Processed"
     ],
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,
