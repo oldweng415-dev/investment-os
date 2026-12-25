@@ -1,22 +1,22 @@
 {
-  "signal_date": "2026-12-23",
-  "decision_date": "2026-12-24",
-  "generated_at": "2026-12-24T02:51:40.842453+00:00",
+  "signal_date": "2026-12-24",
+  "decision_date": "2026-12-28",
+  "generated_at": "2026-12-25T02:43:06.094034+00:00",
   "data_mode": "live_public",
   "historical_data_is_revised": true,
   "scores": {
-    "Buy_Score": 53.13,
-    "Risk_Score": 73.09,
+    "Buy_Score": 53.3,
+    "Risk_Score": 72.95,
     "Margin_Score": 40.0,
-    "Carry_Score": 31.53
+    "Carry_Score": 31.0
   },
   "modules": {
-    "Market_Regime": 9.33,
+    "Market_Regime": 10.73,
     "AI_Cycle": 95.49,
-    "Valuation": 68.23,
-    "Macro": 60.15,
-    "Liquidity": 53.57,
-    "Positioning": 57.26
+    "Valuation": 67.72,
+    "Macro": 60.29,
+    "Liquidity": 52.4,
+    "Positioning": 57.42
   },
   "allocation": {
     "Target_Margin_Pct": 0.0,
@@ -30,9 +30,9 @@
       "AI_Cycle_accelerating"
     ],
     "options_data_available": true,
-    "iv30_pct": 18.3495,
-    "rv20_pct": 29.4264,
-    "iv_minus_rv_pct_points": -11.0769,
+    "iv30_pct": 17.083,
+    "rv20_pct": 29.2169,
+    "iv_minus_rv_pct_points": -12.1338,
     "strike_recommendation_available": false
   },
   "action": "禁止新增融資；建議現金 20%–25%，保留核心持股與風險彈性。",
@@ -64,7 +64,7 @@
   },
   "module_data_quality": {
     "market_regime": {
-      "score": 9.33,
+      "score": 10.73,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -77,7 +77,7 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-24"
     },
     "ai_cycle": {
       "score": 95.49,
@@ -92,10 +92,10 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-24"
     },
     "valuation": {
-      "score": 68.23,
+      "score": 67.72,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -109,10 +109,10 @@
         "forward_estimates_unavailable"
       ],
       "stale_inputs": [],
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-24"
     },
     "macro": {
-      "score": 60.15,
+      "score": 60.29,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -125,10 +125,10 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-24"
     },
     "liquidity": {
-      "score": 53.57,
+      "score": 52.4,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -141,10 +141,10 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-24"
     },
     "positioning": {
-      "score": 57.26,
+      "score": 57.42,
       "available": true,
       "coverage": 1.0,
       "is_proxy": true,
@@ -158,7 +158,7 @@
       },
       "missing_inputs": [],
       "stale_inputs": [],
-      "last_updated": "2026-12-23"
+      "last_updated": "2026-12-24"
     }
   },
   "data_quality": {
@@ -219,53 +219,53 @@
   "modifiers": {
     "panic_bonus": 0.0,
     "euphoria_penalty": 0.0,
-    "expected_return_spread_pct_points": -1.5509
+    "expected_return_spread_pct_points": -1.6003
   },
   "upcoming_events": [],
   "raw_indicators": {
-    "market_regime.spy_trend_distance": -0.0132,
-    "market_regime.qqq_trend_distance": -0.026,
-    "market_regime.soxx_trend_distance": -0.1237,
-    "market_regime.breadth_score": 0.1016,
-    "market_regime.hy_oas": 3.58,
-    "market_regime.hy_oas_percentile": 95.6724,
+    "market_regime.spy_trend_distance": -0.0074,
+    "market_regime.qqq_trend_distance": -0.0211,
+    "market_regime.soxx_trend_distance": -0.1266,
+    "market_regime.breadth_score": 5.6233,
+    "market_regime.hy_oas": 3.55,
+    "market_regime.hy_oas_percentile": 95.1463,
     "ai_cycle.nvidia_revenue_yoy_proxy": 103.2137,
     "ai_cycle.hyperscaler_capex_yoy": 102.4141,
     "ai_cycle.tsmc_hpc_growth": 68.3871,
     "ai_cycle.micron_dc_hbm_score": 778.1841,
-    "valuation.trailing_pe": 18.8356,
-    "valuation.fcf_yield": 1.4313,
-    "valuation.earnings_yield": 5.3091,
-    "valuation.erp": 2.4491,
+    "valuation.trailing_pe": 19.0126,
+    "valuation.fcf_yield": 1.4179,
+    "valuation.earnings_yield": 5.2597,
+    "valuation.erp": 2.3997,
     "macro.core_pce_3m_annualized": 3.7098,
     "macro.sahm_style_gap": 0.0,
-    "macro.claims_4w_26w_ratio": 0.9334,
+    "macro.claims_4w_26w_ratio": 0.9271,
     "macro.yield_curve_stress": 0.0,
     "macro.gdpnow_score": 35.908,
     "liquidity.walcl_bn": 6749.679,
     "liquidity.tga_bn": 849.676,
-    "liquidity.rrp_bn": 0.262,
-    "liquidity.net_fed_liquidity_bn": 5899.741,
-    "liquidity.nfl_13w_change_bn": 30.803,
-    "liquidity.nfl_26w_change_bn": 9.294,
-    "liquidity.nfl_13w_percentile": 57.2817,
+    "liquidity.rrp_bn": 1.415,
+    "liquidity.net_fed_liquidity_bn": 5898.588,
+    "liquidity.nfl_13w_change_bn": 29.521,
+    "liquidity.nfl_26w_change_bn": 43.128,
+    "liquidity.nfl_13w_percentile": 56.9246,
     "liquidity.nfl_formula_check_bn": 0.0,
     "liquidity.reserve_balances_bn": 2995.713,
     "liquidity.real_m2_yoy": 2.3372,
-    "positioning.vix": 15.68,
-    "positioning.vix_percentile": 54.4643,
-    "positioning.vix3m": 19.16,
-    "positioning.vix_term_ratio": 0.8184,
+    "positioning.vix": 14.82,
+    "positioning.vix_percentile": 45.6548,
+    "positioning.vix3m": 18.71,
+    "positioning.vix_term_ratio": 0.7921,
     "positioning.vix_backwardation": 0.0,
-    "positioning.skew": 154.8,
-    "positioning.skew_percentile": 87.9167,
-    "positioning.vvix": 81.53,
-    "positioning.vvix_percentile": 21.9643,
-    "positioning.equity_put_call": 0.53,
-    "positioning.cftc_positioning": 4.0637,
-    "positioning.iv30": 18.3495,
-    "positioning.rv20": 29.4264,
-    "positioning.iv_rv_spread": -11.0769
+    "positioning.skew": 152.37,
+    "positioning.skew_percentile": 89.504,
+    "positioning.vvix": 79.12,
+    "positioning.vvix_percentile": 13.9881,
+    "positioning.equity_put_call": 0.44,
+    "positioning.cftc_positioning": -14.0469,
+    "positioning.iv30": 17.083,
+    "positioning.rv20": 29.2169,
+    "positioning.iv_rv_spread": -12.1338
   },
   "methodology_notes": [
     "live_public FRED history may contain revisions and is not strict PIT.",
@@ -274,8 +274,8 @@
     "Options IV/RV data is a QQQ yfinance proxy. No verified delta is available, so no exact covered-call strike is produced."
   ],
   "margin_execution": {
-    "signal_date": "2026-12-23",
-    "effective_date": "2026-12-24",
+    "signal_date": "2026-12-24",
+    "effective_date": "2026-12-28",
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
@@ -294,16 +294,16 @@
   },
   "return_alpha": {
     "model_version": "v3_rank_relative_alpha_nonoverlap",
-    "signal_date": "2026-12-23",
-    "effective_date": "2026-12-24",
+    "signal_date": "2026-12-24",
+    "effective_date": "2026-12-28",
     "decision_due": false,
     "decision_interval_business_days": 10,
     "last_model_decision_date": "2026-12-16",
     "expert": "risk_off",
     "expected_relative_alpha_60d_pct": 0.0,
     "stable_expected_relative_alpha_60d_pct": 0.0,
-    "static_baseline_60d_pct": 4.853865595222093,
-    "expected_net_return_60d_pct": 4.853865595222093,
+    "static_baseline_60d_pct": 4.860735380109732,
+    "expected_net_return_60d_pct": 4.860735380109732,
     "forecast_rank": 0.0,
     "stable_forecast_rank": 0.0,
     "rank_pass_count": 0,
