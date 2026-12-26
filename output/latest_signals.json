@@ -1,7 +1,7 @@
 {
   "signal_date": "2026-12-24",
   "decision_date": "2026-12-28",
-  "generated_at": "2026-12-25T02:43:06.094034+00:00",
+  "generated_at": "2026-12-26T02:31:06.420084+00:00",
   "data_mode": "live_public",
   "historical_data_is_revised": true,
   "scores": {
@@ -30,9 +30,9 @@
       "AI_Cycle_accelerating"
     ],
     "options_data_available": true,
-    "iv30_pct": 17.083,
+    "iv30_pct": 17.3859,
     "rv20_pct": 29.2169,
-    "iv_minus_rv_pct_points": -12.1338,
+    "iv_minus_rv_pct_points": -11.831,
     "strike_recommendation_available": false
   },
   "action": "禁止新增融資；建議現金 20%–25%，保留核心持股與風險彈性。",
@@ -181,17 +181,19 @@
       "valuation"
     ],
     "unavailable_modules": [],
-    "event_check_available": true,
+    "event_check_available": false,
     "event_calendar": {
-      "status": "complete",
+      "status": "partial",
       "checks": {
         "required_asset_scopes": true,
         "fomc_calendar": true,
-        "bls_major_calendar": true,
+        "bls_major_calendar": false,
         "bea_gdp_or_pce_calendar": true,
         "five_company_earnings": true
       },
-      "missing_checks": [],
+      "missing_checks": [
+        "bls_major_calendar"
+      ],
       "sources": [
         "BEA_RELEASE_SCHEDULE",
         "BLS_ICS",
@@ -263,9 +265,9 @@
     "positioning.vvix_percentile": 13.9881,
     "positioning.equity_put_call": 0.44,
     "positioning.cftc_positioning": -14.0469,
-    "positioning.iv30": 17.083,
+    "positioning.iv30": 17.3859,
     "positioning.rv20": 29.2169,
-    "positioning.iv_rv_spread": -12.1338
+    "positioning.iv_rv_spread": -11.831
   },
   "methodology_notes": [
     "live_public FRED history may contain revisions and is not strict PIT.",
@@ -279,15 +281,11 @@
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "NO_NEW_SIGNAL",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit",
-      "Risk_Override_Hard_Exit"
+      "Signal_Date_Already_Processed"
     ],
-    "hard_exit": true,
-    "increase_streak": 0,
-    "decrease_streak": 0,
+    "hard_exit": false,
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,
     "note": "model_actual_margin_pct is a persistent model target, not broker-confirmed debt."
@@ -302,8 +300,8 @@
     "expert": "risk_off",
     "expected_relative_alpha_60d_pct": 0.0,
     "stable_expected_relative_alpha_60d_pct": 0.0,
-    "static_baseline_60d_pct": 4.860735380109732,
-    "expected_net_return_60d_pct": 4.860735380109732,
+    "static_baseline_60d_pct": 4.860735115835908,
+    "expected_net_return_60d_pct": 4.860735115835908,
     "forecast_rank": 0.0,
     "stable_forecast_rank": 0.0,
     "rank_pass_count": 0,
@@ -320,10 +318,9 @@
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "NO_NEW_SIGNAL",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit"
+      "Signal_Date_Already_Processed"
     ],
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,
