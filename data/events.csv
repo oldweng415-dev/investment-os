@@ -1,5 +1,4 @@
 event_date,asset,event_type,description,source,is_proxy
-2026-12-15,MARKET,macro_release,Producer Price Index,BLS_ICS,False
 2026-12-16,MARKET,macro_release,Census of Fatal Occupational Injuries,BLS_ICS,False
 2026-12-16,MARKET,macro_release,Employer Costs for Employee Compensation,BLS_ICS,False
 2026-12-17,MARKET,macro_release,U.S. Import and Export Price Indexes,BLS_ICS,False
