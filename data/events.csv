@@ -1,5 +1,4 @@
 event_date,asset,event_type,description,source,is_proxy
-2026-12-17,MARKET,macro_release,U.S. Import and Export Price Indexes,BLS_ICS,False
 2026-12-18,MARKET,macro_release,Work Experience of the Population (Annual),BLS_ICS,False
 2026-12-18,MARKET,macro_release,State Employment and Unemployment (Monthly),BLS_ICS,False
 2026-12-23,MARKET,macro_release,Gross Domestic Product,BEA_RELEASE_SCHEDULE,False
