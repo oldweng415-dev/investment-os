@@ -1,7 +1,7 @@
 {
   "signal_date": "2026-12-31",
   "decision_date": "2027-01-04",
-  "generated_at": "2027-01-01T03:00:44.172808+00:00",
+  "generated_at": "2027-01-02T02:48:50.090308+00:00",
   "data_mode": "live_public",
   "historical_data_is_revised": true,
   "scores": {
@@ -31,9 +31,9 @@
       "Major_event_within_10_trading_days"
     ],
     "options_data_available": true,
-    "iv30_pct": 21.0602,
+    "iv30_pct": 21.4348,
     "rv20_pct": 27.5666,
-    "iv_minus_rv_pct_points": -6.5064,
+    "iv_minus_rv_pct_points": -6.1318,
     "strike_recommendation_available": false
   },
   "action": "禁止新增融資；建議現金 20%–25%，保留核心持股與風險彈性。",
@@ -289,9 +289,9 @@
     "positioning.vvix_percentile": 13.8294,
     "positioning.equity_put_call": 0.55,
     "positioning.cftc_positioning": -15.9336,
-    "positioning.iv30": 21.0602,
+    "positioning.iv30": 21.4348,
     "positioning.rv20": 27.5666,
-    "positioning.iv_rv_spread": -6.5064
+    "positioning.iv_rv_spread": -6.1318
   },
   "methodology_notes": [
     "live_public FRED history may contain revisions and is not strict PIT.",
@@ -305,15 +305,11 @@
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "NO_NEW_SIGNAL",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit",
-      "Risk_Override_Hard_Exit"
+      "Signal_Date_Already_Processed"
     ],
-    "hard_exit": true,
-    "increase_streak": 0,
-    "decrease_streak": 0,
+    "hard_exit": false,
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,
     "note": "model_actual_margin_pct is a persistent model target, not broker-confirmed debt."
@@ -328,8 +324,8 @@
     "expert": "risk_off",
     "expected_relative_alpha_60d_pct": 0.0,
     "stable_expected_relative_alpha_60d_pct": 0.0,
-    "static_baseline_60d_pct": 4.8800824497491595,
-    "expected_net_return_60d_pct": 4.8800824497491595,
+    "static_baseline_60d_pct": 4.880082299483089,
+    "expected_net_return_60d_pct": 4.880082299483089,
     "forecast_rank": 0.0,
     "stable_forecast_rank": 0.0,
     "rank_pass_count": 0,
@@ -346,10 +342,9 @@
     "raw_target_margin_pct": 0.0,
     "confirmed_target_margin_pct": 0.0,
     "model_actual_margin_pct": 0.0,
-    "action": "HOLD_ZERO",
+    "action": "NO_NEW_SIGNAL",
     "reasons": [
-      "Risk_Score_Hard_Exit",
-      "Margin_Score_Hard_Exit"
+      "Signal_Date_Already_Processed"
     ],
     "reference_equity": 38827242.0,
     "recommended_loan_amount": 0.0,
